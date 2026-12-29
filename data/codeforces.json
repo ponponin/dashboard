@@ -1,7 +1,7 @@
 {
   "handle": "pon",
-  "updated_at": "2026-12-29T14:56:30.937Z",
-  "rating": 1535,
+  "updated_at": "2026-12-29T23:30:50.442Z",
+  "rating": 1599,
   "history": [
     {
       "contestId": 1672,
@@ -290,6 +290,15 @@
       "ratingUpdateTimeSeconds": 1794760500,
       "oldRating": 1570,
       "newRating": 1535
+    },
+    {
+      "contestId": 2301,
+      "contestName": "Good Bye 2026",
+      "handle": "pon",
+      "rank": 1622,
+      "ratingUpdateTimeSeconds": 1798565700,
+      "oldRating": 1535,
+      "newRating": 1599
     }
   ],
   "recent_divs": [
